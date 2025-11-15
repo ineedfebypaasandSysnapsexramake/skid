@@ -1,1 +1,1 @@
-matafaKA MAKE U OWN
+game.Players.LocalPlayer:Kick("matafaKA MAKE U OWN")
